@@ -3,7 +3,7 @@
 A tiny, no-dependency Python utility for generating project codenames.
 
 Coiled Wheat pairs an adjective with a noun to produce short, memorable names for projects, experiments, infrastructure, and whatever else needs a codename.
-The included noun wordlist was chosen to contain drawable nouns to make codenames womthing that could be turned into an icon, logo, or mascot if desired.
+The included noun wordlist was chosen to contain drawable nouns to make codenames something that could be turned into an icon, logo, or mascot if desired.
 
 Sometimes you get **Brass Badger**. Sometimes you get **Quiet Lantern**. Either way, it's better than naming everything `test-project-3`.
 
